@@ -5,6 +5,11 @@ import { AddToCart } from "@/components/AddToCart";
 import { ProductImage } from "@/components/ProductImage";
 import { getProductBySlug } from "@/lib/catalog";
 import { categoryLabels } from "@/lib/navigation";
+import { products } from "@/lib/products";
+
+export function generateStaticParams() {
+  return products.map((product) => ({ slug: product.slug }));
+}
 
 export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
   const product = getProductBySlug(params.slug);

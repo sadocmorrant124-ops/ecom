@@ -46,9 +46,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               </div>
               <div className="space-y-3">
                 <p className="text-[11px] uppercase tracking-[0.2em] text-stone">Vos achats</p>
-                <a href="/wishlist" className="block transition hover:text-accent">Favoris</a>
-                <a href="/cart" className="block transition hover:text-accent">Panier</a>
-                <a href="/checkout" className="block transition hover:text-accent">Commande</a>
+                <a href="/ecom/wishlist" className="block transition hover:text-accent">Favoris</a>
+                <a href="/ecom/cart" className="block transition hover:text-accent">Panier</a>
+                <a href="/ecom/checkout" className="block transition hover:text-accent">Commande</a>
               </div>
             </div>
             <div className="border-t border-line">
